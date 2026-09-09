@@ -27,7 +27,7 @@ $$\color{#E7DDD3}{\text{Best on desktop! }}$$
 
 <br>
 
-<a href="https://pupkang.straw.page">
+<a href="https://finnfeet.straw.page">
   <img src="https://img.shields.io/badge/Straw-1B2A3B?style=for-the-badge&logoColor=060608&labelColor=1B2A3B">
 </a>
 
