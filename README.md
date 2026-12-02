@@ -4,6 +4,8 @@
 <div align="center">
 hi call me lala or fafa or finn or pawlie for close friends
   yes i have alot of names
+
+ oh and my comms open if u intrested! check my tiktok for full :-)
 <br>
 
 <a href="https://finnfeet.straw.page">
