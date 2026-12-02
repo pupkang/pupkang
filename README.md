@@ -2,7 +2,8 @@
 <img src="https://media.discordapp.net/attachments/1442343257668321400/1577657767475548291/Untitled404_20261202190751.png?ex=6b115bcb&is=6b100a4b&hm=18484e806eb70126aa73c778f8cd7592125bf0f7af4306c7580c07abda15f20d&format=webp&quality=lossless&width=640&height=640" width="500" align="left" />
 <br>
 <div align="center">
-hi call me lala or fafa or pawlie for close friends
+hi call me lala or fafa or finn or pawlie for close friends
+  yes i have alot of names
 <br>
 
 <a href="https://finnfeet.straw.page">
