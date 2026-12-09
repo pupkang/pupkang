@@ -3,9 +3,9 @@
 <br>
 <div align="center">
 hi call me lala or fafa or finn or pawlie for close friends
-  yes i have alot of names
+  yes i have alot of names and I'm a osdd-1b system
 
- oh and my comms open if u intrested! check my tiktok for full :-)
+ oh and my comms open if u intrested! check my tiktok for full 
 <br>
 
 <a href="https://finnfeet.straw.page">
@@ -22,7 +22,7 @@ hi call me lala or fafa or finn or pawlie for close friends
 <br><br>
 
 <p align="center">
-  <a href="https://colormytree.me/2026/01KB8TQP8699FVEZJC4W7BJ9GW">color my tree i will color back if u put gt</a>
+  <a href="https://colormytree.me/2026/01KB8TQP8699FVEZJC4W7BJ9GW">color my tree, ok i can't open tree for some reason i cant sign back for now</a>
 </p>
 </div>
 <br clear="left">
