@@ -1,6 +1,4 @@
-</p>
-<img src="https://media.discordapp.net/attachments/1442343257668321400/1577657767475548291/Untitled404_20261202190751.png?ex=6b115bcb&is=6b100a4b&hm=18484e806eb70126aa73c778f8cd7592125bf0f7af4306c7580c07abda15f20d&format=webp&quality=lossless&width=640&height=640" width="500" align="left" />
-<br>
+
 <div align="center">
 hi call me lala or fafa or finn or pawlie for close friends
   yes i have alot of names and I'm a osdd-1b system
@@ -22,7 +20,10 @@ hi call me lala or fafa or finn or pawlie for close friends
 <br><br>
 
 <p align="center">
-  <a href="https://colormytree.me/2026/01KB8TQP8699FVEZJC4W7BJ9GW">color my tree, ok i can't open tree for some reason i cant sign back for now</a>
+  From.
+mimyfeedhomeless
+BOYYY...... BOYYYYYYY...... UR SO FREAKING CUTE BOYYYYY AWW BRO LOOK AT U DOING TRICKS FOR FOOD BOY.... HAVE A FREAKING NICE CHRISTMAS BOY.... GIFTS AND FOOD AND JOLLINESS BOY..... HOPE UR... VERY HAPPY AND HEALTHY BOYYY...... GOOD LIFE GOOD CHRISTMAS GOOD CHRISTMAS FOOD GOOD CHRISTMAS GIFTS BOY WITH U THE BEST BOY..... secretly loves you in a boy platonic way..... boy....
+<br><br>
+  who ever this is please let me slap you belly
 </p>
-</div>
-<br clear="left">
+
