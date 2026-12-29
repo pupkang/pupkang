@@ -10,10 +10,6 @@ hi call me lala or fafa or finn or pawlie for close friends
   <img src="https://img.shields.io/badge/Straw-HEX3?style=for-the-badge&logoColor=060608&labelColor=HEX3">
 </a>
 
-<a href="https://laluhhlala.atabook.org/">
-  <img src="https://img.shields.io/badge/Atabook-HEX4?style=for-the-badge&logoColor=HEX2&labelColor=HEX4">
-</a>
-
 <a href="https://en.pronouns.page/@PawIie">
   <img src="https://img.shields.io/badge/Pronouns-HEX1?style=for-the-badge&logoColor=HEX3&labelColor=HEX1">
 </a>
