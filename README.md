@@ -4,6 +4,8 @@ hi call me lala or fafa or finn or pawlie for close friends
   yes i have alot of names and I'm a osdd-1b system
 
  oh and my comms open if u intrested! check my tiktok for full 
+
+ I'm rmking my atabook oke
 <br>
 
 <a href="https://finnfeet.straw.page">
