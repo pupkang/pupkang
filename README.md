@@ -1,5 +1,11 @@
 
+
+
 <div align="center">
+  
+<img width="640" height="640" alt="Untitled206_20261231195757" src="https://github.com/user-attachments/assets/68f3710d-b864-4d45-9baf-cc75660cd91d" />
+
+
 hi call me lala or fafa or finn or pawlie for close friends
   yes i have alot of names and I'm a osdd-1b system
 
