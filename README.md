@@ -32,10 +32,9 @@ hi call me lala or fafa or finn or pawlie for close friends
 <br><br>
 
 <p align="center">
-  From.
-mimyfeedhomeless
-BOYYY...... BOYYYYYYY...... UR SO FREAKING CUTE BOYYYYY AWW BRO LOOK AT U DOING TRICKS FOR FOOD BOY.... HAVE A FREAKING NICE CHRISTMAS BOY.... GIFTS AND FOOD AND JOLLINESS BOY..... HOPE UR... VERY HAPPY AND HEALTHY BOYYY...... GOOD LIFE GOOD CHRISTMAS GOOD CHRISTMAS FOOD GOOD CHRISTMAS GIFTS BOY WITH U THE BEST BOY..... secretly loves you in a boy platonic way..... boy....
-<br><br>
-  who ever this is please let me slap you belly
+  THANK YOU SO MUCH FOR THE AWARDS!! 
+
+  i do not remember which awards i g got but i adore every one of them 
+
 </p>
 
