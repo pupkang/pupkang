@@ -15,7 +15,7 @@ hi call me lala or fafa or finn or pawlie for close friends
 
 
 
- I'm rmking my atabook oke
+
 <br>
 
 <a href="https://finnfeet.straw.page">
