@@ -10,8 +10,7 @@ art by hux hux hux hux
 
 
 
-hi call me lala or fafa or finn or pawlie for close friends
-  yes i have alot of names and I'm a osdd-1b system
+call me finn or pawlie or lala , 14- dni unless we alr know each other  
 
 
 
