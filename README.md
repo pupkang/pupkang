@@ -33,7 +33,7 @@ call me finn or pawlie or lala , 14- dni unless we alr know each other
 <p align="center">
   THANK YOU SO MUCH FOR THE AWARDS!! 
 
-  i do not remember which awards i g got but i adore every one of them 
+  i do not remember which awards i got but i adore every one of them 
 
 </p>
 
