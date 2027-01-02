@@ -1,9 +1,10 @@
 
 
 
+
 <div align="center">
   
-<img width="640" height="640" alt="Untitled206_20261231195757" src="https://github.com/user-attachments/assets/68f3710d-b864-4d45-9baf-cc75660cd91d" />
+<img width="349" height="512" alt="Untitled206_20270102220931" src="https://github.com/user-attachments/assets/925c1029-fc48-4d37-9566-e575daed4209" />
 
 art by hux hux hux hux
 
